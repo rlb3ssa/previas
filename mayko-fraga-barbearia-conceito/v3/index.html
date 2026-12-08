@@ -354,7 +354,7 @@ footer b{color:var(--branco);font-weight:500}
 </head>
 <body>
 <nav class="vsel" aria-label="Versões do site"><span>Escolha o visual</span><div><a href="../">1 · Cromado</a><a href="../v2/">2 · Editorial</a><a href="../v3/" aria-current="page">3 · Urbano</a><a href="../v4/">4 · Noturno</a></div></nav>
-<style>.vsel{position:sticky;top:0;z-index:999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 12px;background:#111;color:#fff;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.04em;border-bottom:2px solid #c9ccd2;box-shadow:0 4px 18px rgba(0,0,0,.35)}.vsel span{opacity:.75;text-transform:uppercase;letter-spacing:.14em;font-size:11px}.vsel div{display:flex;gap:6px;overflow-x:auto;max-width:100%;scrollbar-width:none}.vsel a{flex:none;color:#fff;text-decoration:none;padding:8px 13px;border:1px solid #555;border-radius:999px;white-space:nowrap}.vsel a:hover{border-color:#fff}.vsel a[aria-current]{background:#fff;color:#111;border-color:#fff}</style>
+<style>.vsel{position:sticky;top:0;z-index:999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 12px;background:#111;color:#fff;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.04em;border-bottom:2px solid #c9ccd2;box-shadow:0 4px 18px rgba(0,0,0,.35)}.vsel span{opacity:.75;text-transform:uppercase;letter-spacing:.14em;font-size:11px}.vsel div{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:100%}.vsel a{flex:none;color:#fff;text-decoration:none;padding:8px 13px;border:1px solid #555;border-radius:999px;white-space:nowrap}.vsel a:hover{border-color:#fff}.vsel a[aria-current]{background:#fff;color:#111;border-color:#fff}</style>
 
 <div class="portao" aria-hidden="true"><div class="placa"><b>Abrindo</b><span>Seg a Sáb · 8h às 20h</span></div></div>
 
@@ -563,10 +563,10 @@ footer b{color:var(--branco);font-weight:500}
 <script>
 (function(){
   var d=new Date().getDay();var h=document.querySelector('.dia[data-d="'+d+'"]');if(h)h.classList.add('hoje');
-  var p=document.querySelector('.portao');if(p)p.addEventListener('animationend',function(){p.remove()});
+  var p=document.querySelector('.portao');if(p){p.addEventListener('animationend',function(){p.remove()});setTimeout(function(){if(p.parentNode)p.remove()},3500)}
   var els=document.querySelectorAll('.rv,.cab');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -30px 0px'});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
