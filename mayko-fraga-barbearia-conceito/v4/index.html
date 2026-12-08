@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mayko Fraga Barbearia Conceito · Jardim Bela Vista, Goiânia</title>
+<meta name="description" content="Barbearia no Jardim Bela Vista, em Goiânia: corte, barba, barboterapia, progressiva e selagem com o Mayko e o Leandro. Segunda a sábado, das 8h às 20h. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mayko Fraga Barbearia Conceito">
+<meta property="og:description" content="Corte, barba e tratamentos no Jardim Bela Vista, Goiânia. Segunda a sábado, das 8h às 20h.">
+<meta property="og:image" content="https://img-appbarber-appbeleza.s3.sa-east-1.amazonaws.com/maykofraga/establishment-images/maykofraga_1796420002046_f42vlu.jpg">
+<meta name="theme-color" content="#081712">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* NOTURNO · lounge à noite.
+   --noite/--garrafa: o verde-garrafa do fundo, do mais fundo ao mais claro
+   --prata: o metal do monograma MF · --conhaque/--couro: poltrona e balcão
+   --ambar: a luz quente da luminária, usada só onde a luz "cai" */
+:root{
+  --noite:#06110d; --garrafa:#0a1c16; --garrafa2:#0f281f; --musgo:#17392d; --linha:rgba(201,212,208,.13);
+  --prata:#c9d1cf; --brilho:#eef2f0; --texto:#d3dcd8; --apagado:#8ea49b;
+  --conhaque:#c07a3e; --couro:#7b4526; --ambar:#f3c47f;
+  --metal:linear-gradient(105deg,#8a9692 0%,#eef2f0 24%,#a3aeaa 40%,#ffffff 52%,#93a09b 66%,#dfe6e3 84%,#84908c 100%);
+  --vidro:rgba(214,232,224,.045);
+  --display:'Marcellus',serif; --corpo:'Onest',system-ui,sans-serif;
+  --max:1200px; --ease:cubic-bezier(.22,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noite);color:var(--texto);font:400 16px/1.65 var(--corpo);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px;position:relative}
+.metal{background:var(--metal);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+:focus-visible{outline:2px solid var(--ambar);outline-offset:3px}
+
+/* prévia */
+.previa{position:relative;z-index:5;background:var(--noite);color:var(--apagado);font-size:12.5px;letter-spacing:.02em;text-align:center;padding:10px 18px;border-bottom:1px solid rgba(192,122,62,.28)}
+.previa b{color:var(--ambar);font-weight:500}
+
+/* topo (não é sticky: o seletor de versões já gruda no alto) */
+.topo{position:relative;z-index:6}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.sigla{display:flex;align-items:center;gap:12px;font:400 15px/1 var(--display);letter-spacing:.22em;color:var(--brilho)}
+.sigla i{font-style:normal;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(201,209,207,.35);font-size:15px;letter-spacing:0}
+.sigla span{display:none}
+.topo nav{display:none;gap:34px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--apagado)}
+.topo nav a{position:relative;padding:6px 0}
+.topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ambar);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.topo nav a:hover{color:var(--brilho)} .topo nav a:hover::after{transform:scaleX(1)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:56px;padding:0 28px;border-radius:999px;font:500 15px/1 var(--corpo);letter-spacing:.02em;white-space:nowrap;transition:transform .3s var(--ease),box-shadow .3s,background-color .3s,border-color .3s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-luz{background:linear-gradient(180deg,#f7d39a,#e0a35d);color:#1f1207;box-shadow:0 14px 40px -14px rgba(243,196,127,.65),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-luz:hover{transform:translateY(-2px);box-shadow:0 20px 50px -14px rgba(243,196,127,.8),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-vidro{background:var(--vidro);border:1px solid rgba(201,209,207,.28);color:var(--brilho);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-vidro:hover{border-color:var(--prata);transform:translateY(-2px)}
+.topo .btn{min-height:42px;padding:0 18px;font-size:13.5px}
+
+/* ========== HERO ========== */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(60% 50% at 78% 38%,rgba(243,196,127,.13),transparent 70%),
+  radial-gradient(80% 70% at 10% 100%,rgba(23,57,45,.9),transparent 70%),
+  linear-gradient(180deg,var(--noite),var(--garrafa) 45%,var(--garrafa2) 80%,var(--noite))}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(0,0,0,.55))}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;pointer-events:none;background:linear-gradient(transparent,var(--noite))}
+.fio-hero{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fio-hero path{fill:none;vector-effect:non-scaling-stroke}
+.hero-in{position:relative;z-index:2;display:grid;gap:8px;padding-bottom:64px}
+
+/* luminária + selo */
+.palco{position:relative;height:296px;display:flex;justify-content:center}
+.lampada{position:absolute;top:-76px;left:50%;width:150px;margin-left:-75px;height:240px;z-index:3}
+[hidden]{display:none!important}
+.lampada .cabo{position:absolute;left:50%;top:0;width:1px;height:96px;margin-left:-.5px;background:linear-gradient(#000,#6b625a);transform-origin:top}
+.lampada svg{position:absolute;left:24px;top:86px;width:102px;height:52px;overflow:visible}
+.cone{position:absolute;left:50%;top:100px;width:380px;height:300px;margin-left:-190px;z-index:1;pointer-events:none;
+  background:radial-gradient(50% 18% at 50% 2%,rgba(255,226,170,.55),transparent 100%),
+             linear-gradient(180deg,rgba(243,196,127,.22),rgba(243,196,127,.04) 75%,transparent);
+  clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);filter:blur(6px);mix-blend-mode:screen}
+.selo{position:absolute;bottom:6px;left:50%;width:180px;height:180px;margin-left:-90px;z-index:2;border-radius:50%}
+.selo img{width:100%;height:100%;border-radius:50%;object-fit:cover;mix-blend-mode:lighten;filter:contrast(1.05) brightness(1.04)}
+.selo::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(201,209,207,.14)}
+.selo::after{content:"";position:absolute;left:-30%;right:-30%;bottom:-46px;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(243,196,127,.22),transparent);filter:blur(4px)}
+
+.hero-txt{position:relative}
+.onde{display:inline-flex;align-items:center;gap:12px;font:500 11.5px/1 var(--corpo);letter-spacing:.26em;text-transform:uppercase;color:var(--conhaque)}
+.onde::before{content:"";width:28px;height:1px;background:currentColor}
+.titulo{position:relative;margin:18px 0 4px}
+.titulo h1{font:400 clamp(66px,19vw,168px)/.86 var(--display);letter-spacing:-.01em}
+.titulo h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.titulo h1 .l>span{display:inline-block}
+.titulo h1 .l2{padding-left:.9em}
+.corte{position:absolute;left:-6%;top:22%;width:112%;height:62%;overflow:visible;pointer-events:none;z-index:2}
+.sub{font:400 clamp(14px,3.6vw,18px)/1 var(--display);letter-spacing:.5em;text-transform:uppercase;color:var(--prata);margin:18px 0 0 .9em;display:flex;align-items:center;gap:16px}
+.sub::after{content:"";height:1px;flex:1;max-width:120px;background:linear-gradient(90deg,var(--prata),transparent)}
+.frase{font:300 clamp(18px,4.8vw,22px)/1.5 var(--corpo);color:var(--texto);max-width:30ch;margin:28px 0 30px}
+.frase em{font-style:normal;color:var(--ambar)}
+.acoes{display:flex;flex-direction:column;gap:12px;max-width:400px}
+.agora{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:30px;font-size:13.5px;color:var(--apagado)}
+.agora span{display:inline-flex;align-items:center;gap:9px}
+.agora span:first-child{flex-basis:100%}
+@media (min-width:640px){.agora span:first-child{flex-basis:auto}}
+.agora .ponto{width:8px;height:8px;border-radius:50%;background:var(--apagado)}
+.agora .ponto.on{background:#7fe0a8;box-shadow:0 0 0 4px rgba(127,224,168,.15),0 0 12px rgba(127,224,168,.7)}
+.agora b{color:var(--brilho);font-weight:500}
+
+/* ========== GUIA (linha sinuosa que atravessa a página) ========== */
+main{position:relative}
+.guia{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0;display:none}
+.guia path{fill:none;vector-effect:non-scaling-stroke}
+main>section{position:relative;z-index:1}
+
+/* cabeçalhos de seção */
+section{padding:92px 0}
+.cab{margin-bottom:46px;max-width:640px}
+.cab .n{display:flex;align-items:center;gap:12px;font:500 11.5px/1 var(--corpo);letter-spacing:.26em;text-transform:uppercase;color:var(--conhaque)}
+.cab h2{font:400 clamp(40px,9.5vw,72px)/1 var(--display);color:var(--brilho);margin-top:16px;letter-spacing:-.005em}
+.cab .risco{display:block;width:min(320px,70%);height:22px;margin-top:14px;overflow:visible}
+.cab .risco path{fill:none;stroke:url(#gMetal);stroke-width:1.6;stroke-linecap:round}
+.cab p{color:var(--apagado);max-width:50ch;margin-top:14px}
+
+/* vidro */
+.vidro{position:relative;background:linear-gradient(160deg,rgba(225,240,233,.075),rgba(225,240,233,.02));border:1px solid var(--linha);border-radius:22px;
+  backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 40px 70px -40px rgba(0,0,0,.75)}
+
+/* ========== SERVIÇOS ========== */
+#servicos{background:radial-gradient(50% 40% at 85% 20%,rgba(192,122,62,.10),transparent 70%),radial-gradient(45% 40% at 5% 80%,rgba(201,209,207,.06),transparent 70%)}
+.svc-nav{display:none}
+.prof+.prof{margin-top:28px}
+.prof>h3{font:400 26px/1.1 var(--display);color:var(--brilho);margin-bottom:16px;display:flex;align-items:baseline;gap:12px}
+.prof>h3 small{font:400 13px/1 var(--corpo);color:var(--apagado)}
+.cats{display:grid;gap:16px}
+.cat{padding:26px 22px 16px}
+.cat h4{font:500 12px/1 var(--corpo);letter-spacing:.24em;text-transform:uppercase;color:var(--conhaque);margin-bottom:10px}
+.lista{list-style:none}
+.lista li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 18px;padding:15px 0;border-bottom:1px solid rgba(201,212,208,.08)}
+.lista li:last-child{border-bottom:0}
+.lista .nome{font:400 19px/1.25 var(--display);color:var(--brilho)}
+.lista .tempo{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--apagado);margin-top:5px}
+.lista .tempo svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.6}
+.lista .preco{font:400 26px/1 var(--display);color:var(--ambar);white-space:nowrap;text-align:right}
+.lista .preco sup{font:500 11px/1 var(--corpo);letter-spacing:.08em;color:var(--conhaque);margin-right:4px;vertical-align:.95em}
+.svc-pe{display:flex;flex-direction:column;gap:14px;margin-top:28px;color:var(--apagado);font-size:14px}
+.svc-pe a.link{color:var(--prata);border-bottom:1px solid rgba(201,209,207,.4);padding-bottom:2px}
+
+/* modo abas (só com JS) */
+.js .svc-nav{display:block}
+.svc-prof{display:flex;gap:6px;padding:6px;border-radius:999px;border:1px solid var(--linha);background:rgba(0,0,0,.25);width:max-content;max-width:100%;margin-bottom:22px}
+.svc-prof button{position:relative;min-height:48px;padding:0 22px;white-space:nowrap;border-radius:999px;font:500 15px/1 var(--corpo);color:var(--apagado);transition:color .3s,background-color .3s}
+.svc-prof button[aria-selected=true]{background:linear-gradient(180deg,#f7d39a,#e0a35d);color:#1f1207}
+.svc-prof button:not([aria-selected=true]):hover{color:var(--brilho)}
+.js .prof>h3{display:none}
+.js .prof[hidden]{display:none}
+.js .prof+.prof{margin-top:0}
+.svc-cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -22px 18px;padding:0 22px}
+.svc-cats button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--linha);font-size:14px;color:var(--texto);transition:border-color .3s,color .3s,background-color .3s}
+.svc-cats button:hover{border-color:rgba(201,209,207,.45)}
+.svc-cats button[aria-selected=true]{border-color:var(--conhaque);color:var(--ambar);background:rgba(192,122,62,.1)}
+.svc-cats button b{font-weight:400;color:var(--apagado);margin-left:6px;font-size:12px}
+.js .tabs-on .cats{grid-template-columns:1fr}
+.js .tabs-on .cat{display:none}
+.js .tabs-on .cat.ativa{display:block}
+.js .tabs-on .cat.ativa li{animation:sobe .55s var(--ease) both}
+.js .tabs-on .cat.ativa li:nth-child(2){animation-delay:.05s}.js .tabs-on .cat.ativa li:nth-child(3){animation-delay:.1s}
+.js .tabs-on .cat.ativa li:nth-child(4){animation-delay:.15s}.js .tabs-on .cat.ativa li:nth-child(5){animation-delay:.2s}
+.js .tabs-on .cat.ativa li:nth-child(6){animation-delay:.25s}
+@keyframes sobe{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.js .tabs-on .cat h4{display:none}
+.svc-painel{display:block}
+.svc-lado{display:none}
+
+/* ========== EQUIPE ========== */
+#equipe{background:radial-gradient(60% 50% at 50% 0%,rgba(23,57,45,.55),transparent 70%)}
+.equipe{display:grid;gap:18px}
+.barbeiro{padding:30px 26px;overflow:hidden}
+.barbeiro .ini{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:400 40px/1 var(--display);color:var(--brilho);
+  background:radial-gradient(circle at 35% 28%,#9a5a30,#5c321b 60%,#3a1f10);box-shadow:inset 0 2px 0 rgba(255,220,180,.25),inset 0 -6px 14px rgba(0,0,0,.4),0 0 0 1px rgba(201,209,207,.25),0 0 0 7px rgba(201,209,207,.05)}
+.barbeiro.leandro .ini{background:radial-gradient(circle at 35% 28%,#3c6152,#1d3a2f 60%,#10241c)}
+.barbeiro .papel{display:block;margin-top:22px;font:500 11.5px/1 var(--corpo);letter-spacing:.24em;text-transform:uppercase;color:var(--conhaque)}
+.barbeiro h3{font:400 40px/1 var(--display);color:var(--brilho);margin-top:10px}
+.barbeiro p{color:var(--apagado);margin-top:12px;max-width:40ch}
+.barbeiro .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;list-style:none}
+.barbeiro .tags li{font-size:12.5px;padding:7px 12px;border-radius:999px;border:1px solid var(--linha);color:var(--texto)}
+.barbeiro .btn{margin-top:24px;width:100%}
+.barbeiro .marca-d{position:absolute;right:-30px;top:-40px;font:400 220px/1 var(--display);color:rgba(201,209,207,.035);pointer-events:none}
+
+/* ========== A CASA ========== */
+.casa{display:grid;gap:18px}
+.horario{padding:28px 24px}
+.horario h3,.bloco h3{font:400 26px/1.1 var(--display);color:var(--brilho);margin-bottom:6px}
+.horario .status{font-size:13.5px;color:var(--apagado);margin-bottom:16px;min-height:1.5em}
+.horario .status b{color:#9fe8bd;font-weight:500}
+.dia{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px solid rgba(201,212,208,.07);font-size:15px}
+.dia:last-child{border-bottom:0}
+.dia span:last-child{color:var(--prata);font-variant-numeric:tabular-nums}
+.dia.fechado span:last-child{color:var(--apagado)}
+.dia.hoje{margin:0 -14px;padding:11px 14px;border-radius:12px;background:rgba(243,196,127,.09);border-bottom-color:transparent}
+.dia.hoje span:first-child::after{content:"hoje";margin-left:10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ambar)}
+.lado-casa{display:grid;gap:18px}
+.bloco{padding:28px 24px}
+.comod{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.comod div{display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:14px;background:rgba(0,0,0,.18);border:1px solid rgba(201,212,208,.07);font-size:14.5px;color:var(--brilho)}
+.comod svg{width:24px;height:24px;stroke:var(--ambar);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pag{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:16px}
+.pag li{padding:9px 15px;border-radius:999px;border:1px solid rgba(192,122,62,.4);font-size:14px;color:var(--texto);background:rgba(192,122,62,.06)}
+
+/* ========== LOCAL ========== */
+.local{display:grid;gap:18px}
+.mapa{overflow:hidden;padding:8px;min-height:320px}
+.mapa iframe{display:block;width:100%;height:100%;min-height:304px;border:0;border-radius:15px;filter:invert(.9) hue-rotate(160deg) saturate(.55) brightness(.9) contrast(.95)}
+.end-card{padding:28px 24px}
+.end-card .end{font:400 26px/1.25 var(--display);color:var(--brilho)}
+.end-card small{display:block;font:400 14.5px/1.5 var(--corpo);color:var(--apagado);margin-top:10px}
+.tels{display:grid;gap:4px;margin:22px 0 24px}
+.tels a{display:flex;align-items:center;gap:12px;min-height:48px;font-size:18px;color:var(--prata);font-variant-numeric:tabular-nums;border-bottom:1px solid rgba(201,212,208,.07)}
+.tels a svg{width:18px;height:18px;stroke:var(--conhaque);fill:none;stroke-width:1.6}
+.tels a:hover{color:var(--brilho)}
+.end-card .acoes{max-width:none}
+
+/* ========== FINAL ========== */
+.final{text-align:center;padding:110px 0 120px;overflow:hidden;background:radial-gradient(45% 55% at 50% 30%,rgba(243,196,127,.14),transparent 70%)}
+.final .lamp-mini{width:70px;margin:0 auto 26px;display:block;overflow:visible}
+.final h2{font:400 clamp(40px,10vw,88px)/1.04 var(--display);color:var(--brilho);max-width:none;margin:0 auto}
+.final h2 em{font-style:normal;color:var(--ambar);display:block}
+.final p{color:var(--apagado);margin:20px auto 34px;max-width:40ch}
+.final .acoes{margin:0 auto}
+.final .fio-final{display:block;width:100%;height:80px;margin-top:70px;overflow:visible}
+
+footer{padding:34px 0 110px;border-top:1px solid var(--linha);font-size:13px;color:var(--apagado);background:var(--noite)}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer b{font:400 15px/1 var(--display);color:var(--prata);letter-spacing:.1em;font-weight:400}
+
+/* zap fixo no celular */
+.zap{transition:opacity .35s,transform .35s var(--ease);position:fixed;right:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:999px;background:linear-gradient(180deg,#f7d39a,#e0a35d);color:#1f1207;font:500 15px/1 var(--corpo);box-shadow:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.15) inset}
+.zap svg{width:24px;height:24px}
+.zap.some{opacity:0;transform:translateY(20px);pointer-events:none}
+
+/* ========== REVEAL / ENTRADA (só com JS) ========== */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.on{opacity:1;transform:none}
+.js .cab .risco path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease) .25s}
+.js .cab.on .risco path{stroke-dashoffset:0}
+
+.js .lampada .cabo{animation:cabo 1.1s var(--ease) both}
+.js .lampada svg{animation:desce 1.1s var(--ease) both}
+.js .lampada .bulbo{animation:acende 1.4s steps(1) .9s both}
+.js .cone{animation:luz 1.6s ease-out 1s both}
+.js .selo{animation:selo 1.6s var(--ease) 1.15s both}
+.js .titulo h1 .l>span{animation:linha 1.2s var(--ease) both}
+.js .titulo h1 .l1>span{animation-delay:.35s}
+.js .titulo h1 .l2>span{animation-delay:.5s}
+.js .corte .m-trilha{stroke-dasharray:1;stroke-dashoffset:1;animation:traco 1.5s cubic-bezier(.6,.05,.2,1) 1.2s forwards}
+.js .corte .halo{opacity:0;animation:aparece .3s linear 1.25s forwards}
+.js .fio-hero .d{stroke-dasharray:1;stroke-dashoffset:1;animation:traco 2.6s cubic-bezier(.5,0,.2,1) forwards}
+.js .fio-hero .d1{animation-delay:1.4s}.js .fio-hero .d2{animation-delay:1.7s}.js .fio-hero .d3{animation-delay:2s}
+.js .onde,.js .sub,.js .frase,.js .hero .acoes,.js .agora,.js .topo{animation:entra 1s var(--ease) both}
+.js .topo{animation-delay:.1s}.js .onde{animation-delay:.25s}.js .sub{animation-delay:1.7s}.js .frase{animation-delay:1.9s}
+.js .hero .acoes{animation-delay:2.05s}.js .agora{animation-delay:2.2s}
+@keyframes cabo{from{transform:scaleY(0)}}
+@keyframes desce{from{transform:translateY(-120px);opacity:0}}
+@keyframes acende{0%{opacity:.15}12%{opacity:1}18%{opacity:.3}26%{opacity:1}100%{opacity:1}}
+@keyframes luz{0%,8%{opacity:0}14%{opacity:.9}20%{opacity:.25}32%,100%{opacity:1}}
+@keyframes selo{from{opacity:0;transform:translateY(16px) scale(.96);filter:blur(6px)}}
+@keyframes linha{from{transform:translateY(105%)}}
+@keyframes traco{to{stroke-dashoffset:0}}
+@keyframes aparece{to{opacity:1}}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}}
+@keyframes brilho{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.titulo h1 .metal{animation:brilho 9s ease-in-out 3s infinite}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .js .cab .risco path,.js .corte .m-trilha,.js .fio-hero .d{stroke-dashoffset:0}
+  .js .corte .halo{opacity:1}
+}
+
+/* ========== TELAS MAIORES ========== */
+@media (min-width:640px){
+  .acoes{flex-direction:row;max-width:none}
+  .equipe{grid-template-columns:1fr 1fr}
+  .barbeiro .btn{width:auto}
+  .comod{grid-template-columns:repeat(4,1fr)}
+  .cats{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .wrap{padding:0 40px}
+  .sigla span{display:inline}
+  .topo nav{display:flex}
+  .hero-in{grid-template-columns:1.25fr .75fr;align-items:center;min-height:min(820px,calc(100vh - 40px));padding:20px 40px 90px;gap:20px}
+  .hero-txt{order:1} .palco{order:2;height:600px}
+  .lampada{top:-96px;height:330px} .lampada .cabo{height:220px} .lampada svg{top:206px;left:0;width:150px;height:76px}
+  .cone{top:196px;width:600px;margin-left:-300px;height:470px}
+  .selo{width:300px;height:300px;margin-left:-150px;bottom:40px}
+  .hero::after{height:60px}
+  .corte{left:-4%;width:108%}
+  .guia{display:block}
+  .guia .g-trilha{opacity:.45}
+  section{padding:112px 0}
+  .cab{margin-bottom:60px}
+  /* serviços em modo abas: menu lateral + painel */
+  .svc-pe{flex-direction:row;justify-content:space-between;align-items:center}
+  .js .tabs-on.svc{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start}
+  .js .svc-nav{position:sticky;top:70px}
+  .js .svc-prof{width:100%}
+  .js .svc-prof button{flex:1;padding:0 12px}
+  .js .svc-cats{flex-direction:column;margin:0;padding:0;gap:6px}
+  .js .svc-cats button{display:flex;justify-content:space-between;align-items:center;border-radius:14px;min-height:56px;padding:0 20px;font-size:15.5px;text-align:left}
+  .js .tabs-on .cat{padding:34px 40px 24px;min-height:440px}
+  .js .tabs-on .lista .nome{font-size:24px}
+  .js .tabs-on .lista .preco{font-size:32px}
+  .js .tabs-on .lista li{padding:20px 0}
+  .js .svc-lado{display:block;margin-top:22px;padding:22px 20px;border-radius:16px;border:1px dashed rgba(201,212,208,.16);font-size:13.5px;color:var(--apagado)}
+  .js .svc-lado b{display:block;font:400 18px/1.2 var(--display);color:var(--brilho);margin-bottom:6px}
+  .cats{grid-template-columns:1fr 1fr}
+  .barbeiro{padding:40px 38px}
+  .casa{grid-template-columns:.9fr 1.1fr;align-items:start}
+  .horario,.bloco{padding:34px 34px}
+  .local{grid-template-columns:1.3fr .7fr}
+  .mapa{min-height:440px} .mapa iframe{min-height:424px}
+  .end-card{padding:36px 32px;display:flex;flex-direction:column}
+  .end-card .acoes{flex-direction:column;margin-top:auto}
+  .zap{display:none}
+  footer{padding-bottom:34px}
+  footer .wrap{flex-direction:row;justify-content:space-between;align-items:center}
+}
+@media (min-width:1280px){
+  .titulo h1{font-size:176px}
+}
+</style>
+</head>
+<body>
+<nav class="vsel" aria-label="Versões do site"><span>Escolha o visual</span><div><a href="../">1 · Cromado</a><a href="../v2/">2 · Editorial</a><a href="../v3/">3 · Urbano</a><a href="../v4/" aria-current="page">4 · Noturno</a></div></nav>
+<style>.vsel{position:sticky;top:0;z-index:999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 12px;background:#111;color:#fff;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.04em;border-bottom:2px solid #c9ccd2;box-shadow:0 4px 18px rgba(0,0,0,.35)}.vsel span{opacity:.75;text-transform:uppercase;letter-spacing:.14em;font-size:11px}.vsel div{display:flex;gap:6px;overflow-x:auto;max-width:100%;scrollbar-width:none}.vsel a{flex:none;color:#fff;text-decoration:none;padding:8px 13px;border:1px solid #555;border-radius:999px;white-space:nowrap}.vsel a:hover{border-color:#fff}.vsel a[aria-current]{background:#fff;color:#111;border-color:#fff}</style>
+
+<div class="previa">Prévia criada especialmente para a <b>Mayko Fraga Barbearia Conceito</b>. Ajustamos fotos, textos e serviços com você.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gMetal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#7f8c88" stop-opacity=".2"/><stop offset=".35" stop-color="#eef2f0"/><stop offset=".55" stop-color="#ffffff"/><stop offset=".8" stop-color="#a7b2ae"/><stop offset="1" stop-color="#7f8c88" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="gCobre" x1="0" x2="1">
+      <stop offset="0" stop-color="#c07a3e" stop-opacity="0"/><stop offset=".5" stop-color="#e0a35d"/><stop offset="1" stop-color="#c07a3e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gCupula" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3a1f10"/><stop offset=".3" stop-color="#a8643a"/><stop offset=".45" stop-color="#e6b07a"/><stop offset=".62" stop-color="#8a4c27"/><stop offset="1" stop-color="#2a160b"/>
+    </linearGradient>
+    <radialGradient id="gBulbo"><stop offset="0" stop-color="#fff6e2"/><stop offset=".45" stop-color="#ffd793"/><stop offset="1" stop-color="#f3c47f" stop-opacity="0"/></radialGradient>
+  </defs>
+</svg>
+
+<div class="hero">
+  <header class="topo">
+    <div class="wrap">
+      <a href="#" class="sigla" aria-label="Mayko Fraga Barbearia Conceito, início"><i class="metal">MF</i><span>MAYKO FRAGA</span></a>
+      <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#equipe">Barbeiros</a><a href="#casa">A casa</a><a href="#local">Onde fica</a></nav>
+      <a class="btn btn-vidro" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+    </div>
+  </header>
+
+  <!-- linhas sinuosas do fundo: o swoosh do MF se repetindo pela sala -->
+  <svg class="fio-hero" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <path class="d d1" pathLength="1" d="M-40 800 C 260 760 520 620 760 560 S 1180 470 1480 330" stroke="url(#gMetal)" stroke-width="1.2" opacity=".55"/>
+    <path class="d d2" pathLength="1" d="M-40 860 C 300 830 600 700 860 640 S 1240 560 1480 420" stroke="url(#gCobre)" stroke-width="1" opacity=".7"/>
+    <path class="d d3" pathLength="1" d="M-40 300 C 200 340 380 260 560 200 S 920 120 1100 -20" stroke="url(#gMetal)" stroke-width="1" opacity=".22"/>
+  </svg>
+
+  <div class="wrap hero-in">
+    <div class="palco" aria-hidden="false">
+      <div class="lampada" aria-hidden="true">
+        <span class="cabo"></span>
+        <svg viewBox="0 0 150 76">
+          <ellipse class="bulbo" cx="75" cy="66" rx="58" ry="20" fill="url(#gBulbo)"/>
+          <path d="M66 0 h18 v8 C 118 14 140 38 146 62 H4 C 10 38 32 14 66 8 Z" fill="url(#gCupula)"/>
+          <path d="M4 62 H146" stroke="#f3c47f" stroke-opacity=".7" stroke-width="1.2"/>
+          <path d="M30 30 C 50 16 70 12 90 12" stroke="#ffe2b8" stroke-opacity=".35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="cone" aria-hidden="true"></div>
+      <div class="selo"><img src="https://img-appbarber-appbeleza.s3.sa-east-1.amazonaws.com/maykofraga/establishment-images/maykofraga_1796420002046_f42vlu.jpg" alt="Logo da Mayko Fraga Barbearia Conceito: monograma MF prateado cortado por uma curva" width="600" height="600"></div>
+    </div>
+
+    <div class="hero-txt">
+      <p class="onde">Jardim Bela Vista · Goiânia</p>
+      <div class="titulo">
+        <h1 aria-label="Mayko Fraga"><span class="l l1"><span class="metal">Mayko</span></span><span class="l l2"><span class="metal">Fraga</span></span></h1>
+        <!-- o mesmo corte do monograma, atravessando o nome -->
+        <svg class="corte" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <mask id="mCorte" maskUnits="userSpaceOnUse" x="-50" y="-50" width="1100" height="400">
+              <path class="m-trilha" pathLength="1" d="M0 268 C 220 250 420 196 560 150 C 720 98 860 46 1000 22" stroke="#fff" stroke-width="70" fill="none" stroke-linecap="round"/>
+            </mask>
+          </defs>
+          <g mask="url(#mCorte)">
+            <path class="halo" d="M0 270 C 220 244 420 184 560 136 C 720 82 860 34 1000 20 C 860 52 720 112 560 164 C 420 208 220 262 0 270 Z" fill="none" stroke="#0b1f18" stroke-width="16" stroke-linejoin="round"/>
+            <path d="M0 270 C 220 244 420 184 560 136 C 720 82 860 34 1000 20 C 860 52 720 112 560 164 C 420 208 220 262 0 270 Z" fill="url(#gMetal)"/>
+          </g>
+        </svg>
+      </div>
+      <p class="sub">Barbearia Conceito</p>
+      <p class="frase">Fim de expediente, luz baixa e a cadeira esperando. Corte na régua e barba feita <em>sem pressa</em>.</p>
+      <div class="acoes">
+        <a class="btn btn-luz" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+          Agendar pelo WhatsApp</a>
+        <a class="btn btn-vidro" href="#servicos">Ver serviços e preços</a>
+      </div>
+      <div class="agora">
+        <span><i class="ponto" id="pontoAgora"></i><b id="txtAgora">Seg a sáb</b></span>
+        <span>8h–12h · 13h–20h</span>
+        <span>Pix e cartões</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- a linha-guia: desce sinuosa pela página e vai se desenhando com a rolagem -->
+  <svg class="guia" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path class="g-base" d="M96 0 C 96 60 4 70 3 150 C 2 240 97 250 97 330 C 97 420 2 430 3 520 C 4 610 97 620 96 700 C 95 790 3 800 4 880 C 5 950 50 960 50 1000" stroke="rgba(201,212,208,.06)" stroke-width="1"/>
+    <path class="g-trilha" pathLength="1" d="M96 0 C 96 60 4 70 3 150 C 2 240 97 250 97 330 C 97 420 2 430 3 520 C 4 610 97 620 96 700 C 95 790 3 800 4 880 C 5 950 50 960 50 1000" stroke="url(#gMetal)" stroke-width="1.4" opacity=".6"/>
+  </svg>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="n">01 · Serviços</span>
+      <h2>A carta da casa</h2>
+      <svg class="risco" viewBox="0 0 320 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 19 C 90 17 170 10 230 6 C 270 3 300 2 318 3"/></svg>
+      <p>Escolha com quem e o quê. Valor e tempo de cada atendimento, como estão na agenda da barbearia.</p>
+    </div>
+
+    <div class="svc" id="svc">
+      <div class="svc-nav">
+        <div class="svc-prof" role="tablist" aria-label="Profissional">
+          <button role="tab" id="t-mayko" aria-controls="p-mayko" aria-selected="true">Mayko</button>
+          <button role="tab" id="t-leandro" aria-controls="p-leandro" aria-selected="false" tabindex="-1">Com o Leandro</button>
+        </div>
+        <div class="svc-cats" role="tablist" aria-label="Categoria" id="cats-mayko">
+          <button role="tab" data-cat="c-combos" aria-selected="true">Combos <b>6</b></button>
+          <button role="tab" data-cat="c-cabelo" aria-selected="false" tabindex="-1">Cabelo <b>4</b></button>
+          <button role="tab" data-cat="c-barba" aria-selected="false" tabindex="-1">Barba <b>2</b></button>
+          <button role="tab" data-cat="c-acab" aria-selected="false" tabindex="-1">Acabamento <b>2</b></button>
+        </div>
+        <div class="svc-lado" id="lado-mayko"><b>Na cadeira do Mayko</b>Dono da casa. Cortes, barba, barboterapia e os tratamentos de progressiva e selagem.</div>
+        <div class="svc-lado" id="lado-leandro" hidden><b>Na cadeira do Leandro</b>Corte, barba e o combo dos dois, com valores próprios.</div>
+      </div>
+
+      <div class="svc-painel">
+        <div class="prof" id="p-mayko" role="tabpanel" aria-labelledby="t-mayko">
+          <h3>Com o Mayko <small>dono da casa</small></h3>
+          <div class="cats">
+            <div class="cat vidro rv ativa" id="c-combos">
+              <h4>Combos</h4>
+              <ul class="lista">
+                <li><div><div class="nome">Corte + barba</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>60 min</span></div><span class="preco"><sup>R$</sup>85</span></li>
+                <li><div><div class="nome">Corte + barba + sobrancelha</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>60 min</span></div><span class="preco"><sup>R$</sup>90</span></li>
+                <li><div><div class="nome">Corte + sobrancelha</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>60</span></li>
+                <li><div><div class="nome">Corte + penteado</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>50</span></li>
+                <li><div><div class="nome">Corte + progressiva</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>90 min</span></div><span class="preco"><sup>R$</sup>130</span></li>
+                <li><div><div class="nome">Corte + selagem</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>90 min</span></div><span class="preco"><sup>R$</sup>130</span></li>
+              </ul>
+            </div>
+            <div class="cat vidro rv" id="c-cabelo">
+              <h4>Cabelo</h4>
+              <ul class="lista">
+                <li><div><div class="nome">Corte</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>50</span></li>
+                <li><div><div class="nome">Progressiva</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>60 min</span></div><span class="preco"><sup>R$</sup>80</span></li>
+                <li><div><div class="nome">Selagem</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>60 min</span></div><span class="preco"><sup>R$</sup>80</span></li>
+                <li><div><div class="nome">Hidratação</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>20</span></li>
+              </ul>
+            </div>
+            <div class="cat vidro rv" id="c-barba">
+              <h4>Barba</h4>
+              <ul class="lista">
+                <li><div><div class="nome">Barboterapia</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>50</span></li>
+                <li><div><div class="nome">Barba</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>40</span></li>
+              </ul>
+            </div>
+            <div class="cat vidro rv" id="c-acab">
+              <h4>Acabamento</h4>
+              <ul class="lista">
+                <li><div><div class="nome">Acabamento na navalha</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>15</span></li>
+                <li><div><div class="nome">Limpeza nasal</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>15</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="prof" id="p-leandro" role="tabpanel" aria-labelledby="t-leandro">
+          <h3>Com o Leandro <small>valores próprios</small></h3>
+          <div class="cats">
+            <div class="cat vidro rv ativa" id="c-leandro">
+              <h4>Corte e barba</h4>
+              <ul class="lista">
+                <li><div><div class="nome">Corte</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>30</span></li>
+                <li><div><div class="nome">Barba</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>30 min</span></div><span class="preco"><sup>R$</sup>30</span></li>
+                <li><div><div class="nome">Corte e barba</div><span class="tempo"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>60 min</span></div><span class="preco"><sup>R$</sup>60</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-pe rv">
+      <span>Prefere marcar sozinho, sem conversa? <a class="link" href="https://sites.appbarber.com.br/maykofraga" target="_blank" rel="noopener">Agenda online da barbearia</a></span>
+      <a class="btn btn-luz" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Reservar meu horário</a>
+    </div>
+  </div>
+</section>
+
+<section id="equipe">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="n">02 · Barbeiros</span>
+      <h2>Duas cadeiras</h2>
+      <svg class="risco" viewBox="0 0 320 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 19 C 90 17 170 10 230 6 C 270 3 300 2 318 3"/></svg>
+    </div>
+    <div class="equipe">
+      <article class="barbeiro vidro rv">
+        <span class="marca-d" aria-hidden="true">M</span>
+        <div class="ini">M</div>
+        <span class="papel">Dono da casa</span>
+        <h3>Mayko</h3>
+        <p>Cortes, barba e barboterapia, além dos tratamentos de progressiva, selagem e hidratação.</p>
+        <ul class="tags"><li>Combos</li><li>Barboterapia</li><li>Progressiva</li><li>Selagem</li></ul>
+        <a class="btn btn-luz" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar com o Mayko</a>
+      </article>
+      <article class="barbeiro leandro vidro rv">
+        <span class="marca-d" aria-hidden="true">L</span>
+        <div class="ini">L</div>
+        <span class="papel">Barbeiro</span>
+        <h3>Leandro</h3>
+        <p>Corte, barba e o combo dos dois, com valores próprios na tabela da casa.</p>
+        <ul class="tags"><li>Corte R$30</li><li>Barba R$30</li><li>Corte e barba R$60</li></ul>
+        <a class="btn btn-vidro" href="https://wa.me/5562996255881?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20com%20o%20Leandro." target="_blank" rel="noopener">Agendar com o Leandro</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="casa">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="n">03 · A casa</span>
+      <h2>Pode chegar tranquilo</h2>
+      <svg class="risco" viewBox="0 0 320 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 19 C 90 17 170 10 230 6 C 270 3 300 2 318 3"/></svg>
+      <p>Estrutura para esperar bem, vir de carro e trazer a família.</p>
+    </div>
+    <div class="casa">
+      <div class="horario vidro rv">
+        <h3>Horário</h3>
+        <p class="status" id="status">Segunda a sábado, com pausa para o almoço.</p>
+        <div class="dia" data-d="1"><span>Segunda</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia" data-d="2"><span>Terça</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia" data-d="3"><span>Quarta</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia" data-d="4"><span>Quinta</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia" data-d="5"><span>Sexta</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia" data-d="6"><span>Sábado</span><span>08:00–12:00 · 13:00–20:00</span></div>
+        <div class="dia fechado" data-d="0"><span>Domingo</span><span>Fechado</span></div>
+      </div>
+      <div class="lado-casa">
+        <div class="bloco vidro rv">
+          <h3>Comodidades</h3>
+          <div class="comod">
+            <div><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2"/></svg>Wi-fi</div>
+            <div><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>Estacionamento</div>
+            <div><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.8"/><path d="M12 7v6h5l2 6M12 10h5M9.5 11a5 5 0 1 0 6 7.5"/></svg>Acessibilidade</div>
+            <div><svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><path d="M7 21v-6a5 5 0 0 1 10 0v6M10 21v-4M14 21v-4"/></svg>Atende crianças</div>
+          </div>
+        </div>
+        <div class="bloco vidro rv">
+          <h3>Pagamento</h3>
+          <ul class="pag"><li>Pix</li><li>Cartão de crédito</li><li>Cartão de débito</li><li>Dinheiro</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="local">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="n">04 · Onde fica</span>
+      <h2>Jardim Bela Vista</h2>
+      <svg class="risco" viewBox="0 0 320 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 19 C 90 17 170 10 230 6 C 270 3 300 2 318 3"/></svg>
+    </div>
+    <div class="local">
+      <div class="mapa vidro rv"><iframe title="Mapa: Mayko Fraga Barbearia Conceito" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida%20Bela%20Vista%2C%20Qd.%20I%20Lt.%2020%2C%20Jardim%20Bela%20Vista%2C%20Goi%C3%A2nia%20-%20GO%2C%2074863-050&output=embed"></iframe></div>
+      <div class="end-card vidro rv">
+        <p class="end">Avenida Bela Vista, Qd. I, Lt. 20<small>Jardim Bela Vista · Goiânia/GO<br>CEP 74863-050</small></p>
+        <div class="tels">
+          <a href="tel:+5562996255881"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>(62) 99625-5881</a>
+          <a href="tel:+5562996255490"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>(62) 99625-5490</a>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-luz" href="https://www.google.com/maps/dir/?api=1&destination=Avenida%20Bela%20Vista%2C%20Qd.%20I%20Lt.%2020%2C%20Jardim%20Bela%20Vista%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-vidro" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <svg class="lamp-mini rv" viewBox="0 0 70 60" aria-hidden="true">
+      <path d="M35 0 V18" stroke="#6b625a" stroke-width="1"/>
+      <ellipse cx="35" cy="52" rx="30" ry="10" fill="url(#gBulbo)" opacity=".8"/>
+      <path d="M31 18 h8 v4 C 54 25 64 36 67 48 H3 C 6 36 16 25 31 22 Z" fill="url(#gCupula)"/>
+    </svg>
+    <h2 class="rv">A luz fica acesa <em>até as oito da noite.</em></h2>
+    <p class="rv">Segunda a sábado. Manda uma mensagem e garanta sua cadeira.</p>
+    <div class="acoes rv" style="justify-content:center;max-width:400px">
+      <a class="btn btn-luz" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+        Agendar pelo WhatsApp</a>
+      <a class="btn btn-vidro" href="https://sites.appbarber.com.br/maykofraga" target="_blank" rel="noopener">Agenda online</a>
+    </div>
+    <svg class="fio-final" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70 C 300 68 520 50 640 40 C 820 24 1000 10 1200 6 C 1000 18 820 34 640 48 C 520 58 300 70 0 70 Z" fill="url(#gMetal)" opacity=".7"/>
+    </svg>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>MAYKO FRAGA · BARBEARIA CONCEITO</b>
+    <span>Avenida Bela Vista, Qd. I, Lt. 20 · Jardim Bela Vista, Goiânia/GO</span>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5562996255881?text=Ol%C3%A1%2C%20Mayko%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+  Agendar</a>
+
+<script>
+(function(){
+  /* aberto agora? (hora de Goiânia/Brasília) */
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday), m=(+o.hour%24)*60+(+o.minute);
+    var aberto=d>0&&((m>=480&&m<720)||(m>=780&&m<1200));
+    var almoco=d>0&&m>=720&&m<780;
+    var txt,st;
+    if(aberto){txt='Aberto agora';st='<b>Aberto agora</b> · atendimento até as '+(m<720?'12h, volta às 13h':'20h')+'.'}
+    else if(almoco){txt='Pausa de almoço';st='Pausa de almoço. Voltamos às 13h.'}
+    else{var amanha=(d===6&&m>=1200)||d===0?'segunda':(m<480?'hoje':'amanhã');txt='Abre '+amanha+' às 8h';st='Fechado agora. Abrimos '+amanha+' às 8h.'}
+    document.getElementById('txtAgora').textContent=txt;
+    document.getElementById('status').innerHTML=st;
+    if(aberto)document.getElementById('pontoAgora').classList.add('on');
+    var h=document.querySelector('.dia[data-d="'+d+'"]');if(h)h.classList.add('hoje');
+  }catch(e){}
+
+  /* abas de serviços */
+  var svc=document.getElementById('svc');svc.classList.add('tabs-on');
+  var profs=svc.querySelectorAll('.svc-prof [role=tab]'), cats=svc.querySelectorAll('.svc-cats [role=tab]');
+  var pM=document.getElementById('p-mayko'), pL=document.getElementById('p-leandro');
+  var catBox=document.getElementById('cats-mayko'), ladoM=document.getElementById('lado-mayko'), ladoL=document.getElementById('lado-leandro');
+  pL.hidden=true;
+  function ativarProf(btn,foco){
+    profs.forEach(function(b){var on=b===btn;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+    var leandro=btn.id==='t-leandro';
+    pM.hidden=leandro;pL.hidden=!leandro;catBox.hidden=leandro;ladoM.hidden=leandro;ladoL.hidden=!leandro;
+    var c=(leandro?pL:pM).querySelector('.cat.ativa');if(c){c.classList.remove('ativa');void c.offsetWidth;c.classList.add('ativa')}
+    if(foco)btn.focus();
+  }
+  function ativarCat(btn,foco){
+    cats.forEach(function(b){var on=b===btn;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+    pM.querySelectorAll('.cat').forEach(function(c){c.classList.toggle('ativa',c.id===btn.dataset.cat)});
+    if(foco)btn.focus();
+  }
+  function teclado(lista,fn){return function(e){
+    var i=[].indexOf.call(lista,e.currentTarget),n=lista.length,k=e.key;
+    if(k==='ArrowRight'||k==='ArrowDown'){e.preventDefault();fn(lista[(i+1)%n],1)}
+    else if(k==='ArrowLeft'||k==='ArrowUp'){e.preventDefault();fn(lista[(i-1+n)%n],1)}
+  }}
+  profs.forEach(function(b){b.addEventListener('click',function(){ativarProf(b)});b.addEventListener('keydown',teclado(profs,ativarProf))});
+  cats.forEach(function(b){b.addEventListener('click',function(){ativarCat(b)});b.addEventListener('keydown',teclado(cats,ativarCat))});
+
+  /* reveal */
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e)});
+  }else els.forEach(function(e){e.classList.add('on')});
+
+  /* botão fixo some quando já há um botão de WhatsApp na tela */
+  var zap=document.querySelector('.zap'), alvos=document.querySelectorAll('.hero .acoes, .final .acoes, .end-card .acoes');
+  if(zap&&'IntersectionObserver' in window){var vis=new Set();
+    var zio=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});zap.classList.toggle('some',vis.size>0)});
+    alvos.forEach(function(a){zio.observe(a)});}
+
+  /* linha-guia desenhada pela rolagem */
+  var guia=document.querySelector('.guia .g-trilha'), main=document.querySelector('main');
+  if(guia&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    guia.style.strokeDasharray='1';
+    var pend=false;
+    function desenha(){pend=false;var r=main.getBoundingClientRect();var prog=(innerHeight*.75-r.top)/r.height;prog=Math.max(0,Math.min(1,prog));guia.style.strokeDashoffset=1-prog}
+    addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(desenha)}},{passive:true});
+    addEventListener('resize',desenha);desenha();
+  }
+})();
+</script>
+</body>
+</html>
